@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy New Year 2026</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Script font for elegant style -->
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes:wght@400&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loadingScreen" class="loading-screen">
+        <div class="loading-container">
+            <div class="loading-spinner"></div>
+            <div class="countdown-text" id="countdownText">10</div>
+            <p class="loading-message">Get Ready for 2026!</p>
+        </div>
+    </div>
+
+    <!-- Main Celebration Screen -->
+    <div id="celebrationScreen" class="celebration-screen hidden">
+        <div class="sky-background"></div>
+        <div class="fireworks-container" id="fireworksContainer"></div>
+        <div class="balloons-container" id="balloonsContainer"></div>
+        
+        <div class="main-content">
+            <div class="text-wrapper">
+                <!-- Decorative snowflakes and elegant text layout -->
+                <div class="decoration-top">
+                    <span class="snowflake">❄</span>
+                    <span class="snowflake">✦</span>
+                    <span class="snowflake">❄</span>
+                </div>
+
+                <h1 class="main-text script-font line1">
+                    <span class="letter" style="--delay:0s">H</span><span class="letter" style="--delay:0.08s">a</span><span class="letter" style="--delay:0.16s">p</span><span class="letter" style="--delay:0.24s">p</span><span class="letter" style="--delay:0.32s">y</span>
+                </h1>
+
+                <h1 class="main-text script-font line2">
+                    <span class="letter" style="--delay:0.4s">N</span><span class="letter" style="--delay:0.48s">e</span><span class="letter" style="--delay:0.56s">w</span><span class="space"></span><span class="letter" style="--delay:0.64s">Y</span><span class="letter" style="--delay:0.72s">e</span><span class="letter" style="--delay:0.8s">a</span><span class="letter" style="--delay:0.88s">r</span>
+                </h1>
+
+                <div class="banner-decoration">
+                    <div class="banner-line"></div>
+                    <h1 class="main-text script-font year-text line3">
+                        <span class="letter year" style="--delay:0.96s">2</span><span class="letter year" style="--delay:1.04s">0</span><span class="letter year" style="--delay:1.12s">2</span><span class="letter year" style="--delay:1.2s">6</span>
+                    </h1>
+                    <div class="banner-line"></div>
+                </div>
+
+                <div class="decoration-bottom">
+                    <span class="snowflake">❄</span>
+                    <span class="snowflake">✦</span>
+                    <span class="snowflake">❄</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sound Toggle -->
+        <button id="soundToggle" class="sound-toggle" title="Toggle Sound">🔊</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
